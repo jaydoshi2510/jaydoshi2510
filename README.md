@@ -16,7 +16,7 @@ I help users and systems get unstuck, from front-line problem solving in a high-
 
 | Project | Stack | What it shows |
 |---|---|---|
-| [application-support-runbook](https://github.com/jaydoshi2510/application-support-runbook) | Markdown | Incident triage (P1–P4), escalation, runbooks, post-incident review |
+| [application-support-runbook](https://github.com/jaydoshi2510/application-support-runbook) | Markdown | Incident triage (P1-P4), escalation, runbooks, post-incident review |
 | [sql-support-queries](https://github.com/jaydoshi2510/sql-support-queries) | SQL | Operational support queries, SLA, backlog, repeat incidents, MTTR by priority |
 | [cloud-cost-monitor](https://github.com/jaydoshi2510/cloud-cost-monitor) | Python, Azure | Azure cost reporting, budget alerts, idle resource detection |
 | [security-log-monitor](https://github.com/jaydoshi2510/security-log-monitor) | Python | Failed-login detection, brute-force / off-hours alerts |
@@ -30,14 +30,14 @@ I help users and systems get unstuck, from front-line problem solving in a high-
 
 ## 💼 Experience
 
-- **Amazon (Cambridge, ON)**, Fulfillment Operations (Sep 2025 – Dec 2025)
-- **Woxro**, Software Engineer / Application Support (Mar 2022 – Jun 2023)
-- **Customer service**, No Frills (2024 – 2025)
+- **Amazon (Cambridge, ON)**, Fulfillment Operations (Sep 2025 - Dec 2025)
+- **Woxro**, Software Engineer / Application Support (Mar 2022 - Jun 2023)
+- **Customer service**, No Frills (2024 - 2025)
 
 ## 🎓 Education
 
-- Graduate Certificate, Mobile Solution Development, Conestoga College (2024 – 2025)
-- B.E. Computer Engineering, Parul University (2017 – 2021)
+- Graduate Certificate, Mobile Solution Development, Conestoga College (2024 - 2025)
+- B.E. Computer Engineering, Parul University (2017 - 2021)
 
 ## 📫 Contact
 
