@@ -22,6 +22,10 @@ I help users and systems get unstuck — from front-line problem solving in a hi
 | [sql-support-queries](https://github.com/jaydoshi2510/sql-support-queries) | Help desk reporting schema and SQL queries — SLA breaches, agent workload, resolution times, aging | SQL, Python, SQLite |
 | [powershell-admin-toolkit](https://github.com/jaydoshi2510/powershell-admin-toolkit) | Safe, read-only PowerShell scripts for system, disk, service, user, and network info on Windows | PowerShell |
 | [network-diagnostics](https://github.com/jaydoshi2510/network-diagnostics) | DNS lookup, TCP port checks, and latency/ping diagnostics from the command line | Python |
+| [data-analysis-dashboard](https://github.com/jaydoshi2510/data-analysis-dashboard) | Support-ticket CSV analysis — volume, resolution times, SLA breaches, CSAT, and weekly trends with HTML/JSON reports | Python, CSV, SVG |
+| [security-log-monitor](https://github.com/jaydoshi2510/security-log-monitor) | Auth log monitor detecting brute-force and password-spraying attacks, with SQLite history and reports | Python, SQLite |
+| [cloud-cost-monitor](https://github.com/jaydoshi2510/cloud-cost-monitor) | Cloud billing cost and anomaly monitor with budgets, forecasts, and CSV/JSON reports | Python, SQLite |
+| [business-requirements-tracker](https://github.com/jaydoshi2510/business-requirements-tracker) | Requirements, user stories, acceptance criteria, and traceability tracker with Markdown/CSV/JSON export | Python, SQLite |
 
 Each project includes a README with setup and usage examples, plus tests.
 
